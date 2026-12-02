@@ -218,7 +218,7 @@ npx duc-mt
 ## 🔐 PGP Key
 
 For encrypted contact: `D2F1 F373 9A4E 465E 737C 1F38 F9E9 1488 183E D044`
-or look up `ducmai-network@gmail.com` on a public keyserver.
+or look up `ducmai.network@gmail.com` on a public keyserver.
 
 ---
 
