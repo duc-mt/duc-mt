@@ -94,44 +94,40 @@ I'm **Mai Tan Duc** — a Network Engineer based in Vietnam who builds and autom
 ## ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-318%20hrs%2058%20mins-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-101%20hrs%2035%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.97%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.77%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 306.2 kB Used in GitHub's Storage 
+> 📦 323.9 kB Used in GitHub's Storage 
  > 
-> 🏆 2,608 Contributions in the Year 2026
+> 🏆 3,150 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 29 Public Repositories 
+> 📜 30 Public Repositories 
  > 
-> 🔑 16 Private Repositories 
+> 🔑 18 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4886 commits        ███████████░░░░░░░░░░░░░░   42.29 % 
-🌆 Daytime                2803 commits        ██████░░░░░░░░░░░░░░░░░░░   24.26 % 
-🌃 Evening                2709 commits        ██████░░░░░░░░░░░░░░░░░░░   23.45 % 
-🌙 Night                  1155 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+🌞 Morning                4987 commits        ██████████░░░░░░░░░░░░░░░   41.87 % 
+🌆 Daytime                2932 commits        ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
+🌃 Evening                2808 commits        ██████░░░░░░░░░░░░░░░░░░░   23.57 % 
+🌙 Night                  1185 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   1673 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.48 % 
-Tuesday                  1553 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
-Wednesday                1612 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-Thursday                 1576 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-Friday                   1472 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
-Saturday                 1856 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-Sunday                   1811 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.68 % 
+Monday                   1737 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
+Tuesday                  1621 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
+Wednesday                1655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Thursday                 1614 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+Friday                   1518 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
+Saturday                 1904 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
+Sunday                   1863 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
 ```
 
 
@@ -141,64 +137,35 @@ Sunday                   1811 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Other                    29 hrs 51 mins      █████████████████████░░░░   84.06 % 
-CSV                      2 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
-Bash                     2 hrs 43 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
-JSON                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
-Markdown                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Antigravity CLI          14 hrs 2 mins       ██████████░░░░░░░░░░░░░░░   39.55 % 
-Termius                  6 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
-Antigravity Desktop      6 hrs               ████░░░░░░░░░░░░░░░░░░░░░   16.94 % 
-Bash                     5 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
-Claude Code              2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      18 hrs 5 mins       █████████████░░░░░░░░░░░░   50.94 % 
-Linux                    17 hrs 25 mins      ████████████░░░░░░░░░░░░░   49.06 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 27 hrs 57 mins (78.73%)
-
-✍️ 0 lines written by AI, 110 lines written by hand (0.0% AI-written)
-
-🔤 4,781,330 Input Tokens, 83,977 Output Tokens
-
-💵 $11.03 Estimated AI Cost This Week
-
-🧠 91 AI Sessions, 982 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Claude                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-M                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 345 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   25 repos            ███████████████░░░░░░░░░░   58.14 % 
-HTML                     6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-Shell                    5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-Go                       3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
-HCL                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Python                   27 repos            ███████████████░░░░░░░░░░   58.70 % 
+Shell                    5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+HTML                     5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+Go                       3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+HCL                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
 ```
 
 
 
 
- Last Updated on 01/11/2026 04:02:32 UTC
+ Last Updated on 18/12/2026 10:13:44 UTC
 <!--END_SECTION:waka-->
 
 ---
