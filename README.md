@@ -94,6 +94,10 @@ I'm **Mai Tan Duc** — a Network Engineer based in Vietnam who builds and autom
 ## ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-330%20hrs%2037%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%2021%20mins-blue?style=flat)
+
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.77%20million%20lines%20of%20code-blue?style=flat)
@@ -102,11 +106,11 @@ I'm **Mai Tan Duc** — a Network Engineer based in Vietnam who builds and autom
 
 > 📦 323.9 kB Used in GitHub's Storage 
  > 
-> 🏆 3,150 Contributions in the Year 2026
+> 🏆 3,154 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 30 Public Repositories 
+> 📜 32 Public Repositories 
  > 
 > 🔑 18 Private Repositories 
  > 
@@ -137,13 +141,13 @@ Sunday                   1863 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+INI                      3 mins              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Unknown Editor           3 mins              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      3 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -155,17 +159,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   27 repos            ███████████████░░░░░░░░░░   58.70 % 
-Shell                    5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
-HTML                     5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
-Go                       3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
-HCL                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+Python                   27 repos            ██████████████░░░░░░░░░░░   56.25 % 
+Shell                    5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+HTML                     5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+Go                       3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+HCL                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 ```
 
 
 
 
- Last Updated on 18/12/2026 10:13:44 UTC
+ Last Updated on 19/12/2026 03:44:19 UTC
 <!--END_SECTION:waka-->
 
 ---
