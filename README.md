@@ -94,11 +94,11 @@ I'm **Mai Tan Duc** — a Network Engineer based in Vietnam who builds and autom
 ## ⏱️ Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-330%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-330%20hrs%2040%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%2021%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-11-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.77%20million%20lines%20of%20code-blue?style=flat)
 
@@ -110,28 +110,28 @@ I'm **Mai Tan Duc** — a Network Engineer based in Vietnam who builds and autom
  > 
 > 💼 Opted to Hire
  > 
-> 📜 32 Public Repositories 
+> 📜 28 Public Repositories 
  > 
 > 🔑 18 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4987 commits        ██████████░░░░░░░░░░░░░░░   41.87 % 
-🌆 Daytime                2932 commits        ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
-🌃 Evening                2808 commits        ██████░░░░░░░░░░░░░░░░░░░   23.57 % 
-🌙 Night                  1185 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
+🌞 Morning                4988 commits        ██████████░░░░░░░░░░░░░░░   41.86 % 
+🌆 Daytime                2933 commits        ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
+🌃 Evening                2808 commits        ██████░░░░░░░░░░░░░░░░░░░   23.56 % 
+🌙 Night                  1187 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   1737 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
-Tuesday                  1621 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
+Monday                   1738 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
+Tuesday                  1621 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
 Wednesday                1655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
-Thursday                 1614 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+Thursday                 1614 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
 Friday                   1518 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
-Saturday                 1904 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
-Sunday                   1863 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
+Saturday                 1906 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
+Sunday                   1864 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
 ```
 
 
@@ -159,17 +159,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   27 repos            ██████████████░░░░░░░░░░░   56.25 % 
-Shell                    5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-HTML                     5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-Go                       3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-HCL                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+Python                   27 repos            ██████████████░░░░░░░░░░░   55.10 % 
+Shell                    5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+HTML                     5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+Go                       3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+HCL                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 ```
 
 
 
 
- Last Updated on 19/12/2026 03:44:19 UTC
+ Last Updated on 20/12/2026 03:29:21 UTC
 <!--END_SECTION:waka-->
 
 ---
