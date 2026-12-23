@@ -98,40 +98,40 @@ I'm **Mai Tan Duc** — a Network Engineer based in Vietnam who builds and autom
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%2021%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-14-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-15-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.77%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.79%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 324.3 kB Used in GitHub's Storage 
+> 📦 325.3 kB Used in GitHub's Storage 
  > 
-> 🏆 3,175 Contributions in the Year 2026
+> 🏆 3,222 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 29 Public Repositories 
+> 📜 31 Public Repositories 
  > 
 > 🔑 18 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5002 commits        ██████████░░░░░░░░░░░░░░░   41.91 % 
-🌆 Daytime                2934 commits        ██████░░░░░░░░░░░░░░░░░░░   24.59 % 
-🌃 Evening                2812 commits        ██████░░░░░░░░░░░░░░░░░░░   23.56 % 
-🌙 Night                  1186 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.94 % 
+🌞 Morning                5003 commits        ██████████░░░░░░░░░░░░░░░   41.75 % 
+🌆 Daytime                2939 commits        ██████░░░░░░░░░░░░░░░░░░░   24.53 % 
+🌃 Evening                2854 commits        ██████░░░░░░░░░░░░░░░░░░░   23.82 % 
+🌙 Night                  1186 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   1743 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
-Tuesday                  1621 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
-Wednesday                1655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
-Thursday                 1614 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
-Friday                   1518 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.72 % 
-Saturday                 1906 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
-Sunday                   1877 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+Monday                   1744 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
+Tuesday                  1641 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+Wednesday                1659 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+Thursday                 1614 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Friday                   1518 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
+Saturday                 1907 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
+Sunday                   1899 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
 ```
 
 
@@ -141,16 +141,15 @@ Sunday                   1877 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Ho_Chi_Minh
 
 💬 Programming Languages: 
-Markdown                 17 mins             ██████████████████░░░░░░░   73.71 % 
-INI                      3 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.52 % 
-TOML                     2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
+INI                      3 mins              ████████████████░░░░░░░░░   62.84 % 
+TOML                     2 mins              █████████░░░░░░░░░░░░░░░░   37.16 % 
 
 🔥 Editors: 
-Unknown Editor           20 mins             ███████████████████████░░   90.23 % 
-Vim                      2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
+Unknown Editor           3 mins              ████████████████░░░░░░░░░   62.84 % 
+Vim                      2 mins              █████████░░░░░░░░░░░░░░░░   37.16 % 
 
 💻 Operating System: 
-Mac                      23 mins             █████████████████████████   100.00 % 
+Mac                      6 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -162,17 +161,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   27 repos            ██████████████░░░░░░░░░░░   54.00 % 
-Shell                    5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-HTML                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-Go                       3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
-HCL                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+Python                   27 repos            █████████████░░░░░░░░░░░░   50.94 % 
+Shell                    5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
+HTML                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
+Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+HCL                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
 ```
 
 
 
 
- Last Updated on 22/12/2026 05:23:31 UTC
+ Last Updated on 23/12/2026 04:40:34 UTC
 <!--END_SECTION:waka-->
 
 ---
